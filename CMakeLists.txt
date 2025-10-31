@@ -7,6 +7,7 @@ find_package(catkin REQUIRED COMPONENTS
   rospy
   actionlib
   actionlib_msgs
+  geometry_msgs
 )
 
 ## --- 2. Gerar as Actions (add_action_files / generate_messages) ---
@@ -16,12 +17,14 @@ find_package(catkin REQUIRED COMPONENTS
 add_action_files(
   FILES
   MoveRelative.action
+  NavegarPara.action   # A NOVA ACTION
 )
 
 # Gera o código-fonte (Python/C++) a partir dos arquivos .action
 generate_messages(
   DEPENDENCIES
   actionlib_msgs
+  geometry_msgs
 )
 
 ## --- 3. Configuração do Pacote (catkin_package) ---
@@ -31,7 +34,7 @@ generate_messages(
 #
 # ESTE COMANDO DEVE VIR DEPOIS de generate_messages()
 catkin_package(
-  CATKIN_DEPENDS rospy actionlib actionlib_msgs
+  CATKIN_DEPENDS rospy actionlib actionlib_msgs geometry_msgs
   # Não é um pacote C++, então não precisamos de LIBRARIES ou INCLUDE_DIRS
 )
 
@@ -42,5 +45,7 @@ catkin_package(
 catkin_install_python(PROGRAMS
   scripts/move_relative_server.py
   scripts/move_pioneer_client.py
+  scripts/navigation_server.py   # ADICIONE ESTA LINHA
+  scripts/goal_sender.py         # ADICIONE ESTA LINHA
   DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )

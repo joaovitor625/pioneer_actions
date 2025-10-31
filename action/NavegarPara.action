@@ -1,0 +1,13 @@
+# ----- Definicao do GOAL -----
+# Queremos ir para uma coordenada (x,y) absoluta
+# baseada na odometria inicial.
+# (Usamos Pose2D por conveniencia, mas so usaremos x e y)
+geometry_msgs/Pose2D meta
+---
+# ----- Definicao do RESULT -----
+# Retorna se a meta foi atingida com sucesso
+bool sucesso
+---
+# ----- Definicao do FEEDBACK -----
+# Retorna a posicao atual do robo durante a execucao
+geometry_msgs/Pose2D pose_atual

@@ -1,0 +1,7 @@
+# Lista de metas (coordenadas absolutas em 'x' e 'y') 
+# que o goal_sender vai enviar para o navigation_server.
+metas_a_enviar:
+  - {nome: 'Meta 1 (Leste)',  x: 2.0, y: -0.5}
+  - {nome: 'Meta 2 (Nordeste)', x: 2.0, y: 1.0}
+  - {nome: 'Meta 3 (Noroeste)', x: -1.0, y: -1.0}
+  - {nome: 'Meta 4 (Origem)',  x: 0.0, y: 0.0}

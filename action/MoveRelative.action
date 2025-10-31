@@ -1,0 +1,16 @@
+# ----- Definicao do GOAL -----
+# Mover X metros linearmente
+# e Z radianos angularmente (rotacao).
+float32 linear_distance_x
+float32 angular_distance_z
+---
+# ----- Definicao do RESULT -----
+# Retorna o deslocamento final real e se foi sucesso
+bool success
+float32 final_linear_x
+float32 final_angular_z
+---
+# ----- Definicao do FEEDBACK -----
+# Retorna o deslocamento atual durante a execucao
+float32 linear_traveled_x
+float32 angular_traveled_z

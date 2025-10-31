@@ -1,0 +1,9 @@
+<launch>
+
+  <node name="move_pioneer_client" pkg="pioneer_actions" type="move_pioneer_client.py" output="screen">
+
+    <rosparam file="$(find pioneer_actions)/config/s.yaml" command="load" />
+
+  </node>
+
+</launch>

@@ -1,0 +1,8 @@
+# Define a lista de movimentos que o cliente vai ler.
+# O nome "sequencia_movimentos" sera o nome do parametro no ROS.
+sequencia_movimentos:
+  - {nome: 'Andar 1m para frente',  linear: 1.0,  angular: 0.0}
+  - {nome: 'Girar 90 graus esq', linear: 0.0,  angular: 1.5708} # pi/2
+  - {nome: 'Andar 0.5m para frente', linear: 0.5,  angular: 0.0}
+  - {nome: 'Girar 180 graus',      linear: 0.0,  angular: 3.1415} # pi
+  - {nome: 'Girar -90 graus', linear: 0.0, angular: 1.5708} # pi/2

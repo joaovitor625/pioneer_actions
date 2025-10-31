@@ -1,0 +1,16 @@
+sequencia_movimentos:
+  # Lado 1 do quadrado
+  - {nome: 'Lado 1 (1m)',  linear: 1.0,  angular: 0.0}
+  - {nome: 'Gira 90 graus', linear: 0.0,  angular: 1.5708} 
+
+  # Lado 2 do quadrado
+  - {nome: 'Lado 2 (1m)',  linear: 1.0,  angular: 0.0}
+  - {nome: 'Gira 90 graus', linear: 0.0,  angular: 1.5708}
+
+  # Lado 3 do quadrado
+  - {nome: 'Lado 3 (1m)',  linear: 1.0,  angular: 0.0}
+  - {nome: 'Gira 90 graus', linear: 0.0,  angular: 1.5708}
+
+  # Lado 4 do quadrado
+  - {nome: 'Lado 4 (1m)',  linear: 1.0,  angular: 0.0}
+  - {nome: 'Gira 90 graus (fim)', linear: 0.0,  angular: 1.5708}

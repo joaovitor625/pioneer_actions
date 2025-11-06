@@ -90,26 +90,25 @@ Quando o estado retorna para `NAVEGANDO`, o P-Controller recalcula a rota para a
 ### Instalação
 
 1.  Clone este repositório para dentro da pasta `src/` do seu Catkin Workspace:
-    ```bash
-    cd ~/catkin_ws/src
-    git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git) pioneer_actions
-    ```
+```bash
+cd ~/catkin_ws/src
+git clone https://github.com/seu-usuario/seu-repositorio.git pioneer_actions
+```
 
 2.  Compile o workspace:
-    ```bash
-    cd ~/catkin_ws
-    catkin_make
-    source devel/setup.bash
-    ```
+```bash
+cd ~/catkin_ws
+catkin_make
+source devel/setup.bash
+```
 
 ### Execução
 
 O pacote é projetado para ser executado com um único arquivo de lançamento que inicia todos os drivers e nós de navegação.
 
-> **⚠️ Atenção:** Certifique-se de que os drivers do laser e do robô (`/dev/ttyS0`, `/dev/ttyS1`) estão configurados corretamente no arquivo `.launch` antes de executar.
-
 ```bash
 roslaunch pioneer_actions iniciar_navegacao.launch
+```
 
 ---
 
@@ -131,3 +130,4 @@ metas_a_enviar:
   - {nome: 'Meta 4 (Origem)',  x: 0.0, y: 0.0}
   # Adicione novas metas aqui
   - {nome: 'Nova Meta', x: -1.0, y: 1.5}
+```

@@ -1,0 +1,59 @@
+# pioneer_actions
+
+Repositório com scripts e pacotes para definir ações comportamentais de um robô Pioneer (ex.: Pioneer 3-DX). Projetado como material de apoio para a disciplina "Robótica Avançada" (UNIFEI). Contém implementações de baixo nível e exemplos de alto nível para controle, planejamento simples e integração com simuladores/ROS.
+
+## Objetivo
+Documentar e agrupar ações reutilizáveis (movimento básico, navegação simples, sequências de comportamento) para experimentos e demonstrações em sala/laboratório.
+
+## Estrutura sugerida
+- /src/              — código-fonte (scripts Python/C++ para ações)
+- /launch/           — arquivos de lançamento (roslaunch) para simulação/execução
+- /config/           — parâmetros e arquivos de configuração
+- /docs/             — documentação adicional e notas de experimento
+- /sim/              — mundos e recursos para simulação (Gazebo, se aplicável)
+- README             — este arquivo
+- LICENSE            — licença do projeto
+
+(Ajuste conforme o conteúdo real do repositório.)
+
+## Requisitos
+- Ubuntu (recomendado) ou outro Linux compatível
+- ROS (ex.: Melodic/Noetic) se o projeto for integrado com ROS
+- Python 3.x (ou Python 2.7, conforme o código)
+- Dependências listadas em requirements.txt ou package.xml
+
+## Instalação
+1. Clone o repositório:
+    git clone <URL-do-repositório>
+2. Instale dependências:
+    - Para Python: pip install -r requirements.txt
+    - Para ROS: rosdep install --from-paths src --ignore-src -r -y
+3. (Se ROS) compile o workspace:
+    catkin_make
+    source devel/setup.bash
+
+## Uso (exemplos)
+- Executar um script de ação:
+  python3 src/exemplo_acao.py
+- Rodar simulação com ROS/Gazebo:
+  roslaunch pioneer_actions sim.launch
+
+(Substitua pelos nomes reais de scripts/launch presentes.)
+
+## Testes e Simulação
+- Inclua instruções de como iniciar testes unitários ou experiências em simulação.
+- Forneça parâmetros de exemplo e procedimentos curtos para reproduzir resultados.
+
+## Contribuição
+- Abra issues para bugs e melhorias.
+- Envie pull requests com descrições claras e testes.
+- Siga o padrão de código e documente novas ações em /docs.
+
+## Licença
+Indique a licença (ex.: MIT, Apache 2.0). Se não definida, adicione um arquivo LICENSE.
+
+## Contato
+Para dúvidas ou ajuda, abra uma issue no repositório ou contate o autor responsável pelo projeto.
+
+---
+Adapte este README conforme os arquivos e a finalidade exata do seu repositório.

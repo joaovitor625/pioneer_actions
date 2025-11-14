@@ -131,3 +131,23 @@ metas_a_enviar:
   # Adicione novas metas aqui
   - {nome: 'Nova Meta', x: -1.0, y: 1.5}
 ```
+
+Aprensentação
+--------------
+Existe um documento de apresentação desse trabalho que está na pasta docs, para acesso rápido [clique aqui](./docs/Apresentacao_Robótica_Avançada.pdf).
+
+Videos
+--------------
+No link a seguir do drive tem os videos de funcionamento do projeto
+[https://drive.google.com/drive/folders/1qHKAQpzJPDvD7S-i59aWfuAFcNK8DGtT?usp=sharing](https://drive.google.com/drive/folders/1qHKAQpzJPDvD7S-i59aWfuAFcNK8DGtT?usp=sharing)
+
+
+Contribuidores
+--------------
+- Henrique Xavier Vincetini
+- João Vitor Barbosa Pinheiro
+- Julia Da Cruz Viana
+
+Professor responsável
+---------------------
+- Guilherme de Souza Bastos
